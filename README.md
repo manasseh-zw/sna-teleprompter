@@ -1,4 +1,8 @@
-# bun-react-tailwind-shadcn-template
+# SNA Teleprompter
+
+Minimal prompt viewer for recording a small single-speaker Shona dataset.
+
+The app loads prompts from `data/shona-prompts.csv` and shows one line at a time with the filename to save as.
 
 To install dependencies:
 
@@ -12,10 +16,15 @@ To start a development server:
 bun dev
 ```
 
-To run for production:
+To build:
 
 ```bash
-bun start
+bun build
 ```
 
-This project was created using `bun init` in bun v1.3.5. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+Keyboard shortcuts:
+
+- `Space`: next prompt
+- `ArrowLeft`: previous prompt
+
+The current implementation does not persist progress. The prompt pack also has a Markdown mirror at `data/shona-prompts.md` for manual review and editing.
